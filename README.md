@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on, **Villen Launcher**
 
-- 🌱 I’m currently learning, **React, Nextjs**
+- 🌱 I’m currently learning, **Rust**
 
 - 📄 Projects, [Villen Projects](https://github.com/VillenProjects)
 
